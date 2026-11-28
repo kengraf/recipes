@@ -1,4 +1,4 @@
-[![ResultImage](/images/spatchcock-turkey.jpg)
+[![ResultImage](/images/spatchcock-turkey.jpg)]
 
 # Spatchcock Turkey
 [Adopted fron source](https://www.sipandfeast.com/spatchcock-turkey/)
@@ -14,6 +14,7 @@ Dry brine time: 1 day
 - 2 large carrots chopped
 - 3 ribs celery chopped
 - 2 large onions chopped
+- 6 cloves garlic whole
 - 2 teaspoons black pepper
 - 1 tablespoon thyme leaves
 - 10 large sage leaves minced
@@ -24,7 +25,7 @@ Dry brine time: 1 day
 - Remove the turkey 1 hour before roasting.  Dry off the turkey with paper towels and season with pepper. 
 - Preheat the oven to 400f.
 - Mix the butter with the thyme and sage to form a paste.
-- Place all of the vegetables on a baking sheet and then place a wire rack on top of them.
+- Place all of the vegetables on a baking sheet and then place a wire rack on top of them. (place garlic together, they make a great add to mashed potatoes).
 - Place the turkey on top of the baking sheet/wire rack and tuck the wings underneath to prevent burning.
 - Spread the herb butter on top and underneath the skin.
 - Place bird in oven, add 2 cups water to pan.  (add another cup half way if pan dries out).
