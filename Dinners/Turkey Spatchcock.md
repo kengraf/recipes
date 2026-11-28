@@ -1,7 +1,7 @@
-[![ResultImage](/images/turkey spatchcock.jpg)
+[![ResultImage](/images/spatchcock-turkey.jpg)
 
 # Spatchcock Turkey
-[Source](https://www.sipandfeast.com/spatchcock-turkey/)
+[Adopted fron source](https://www.sipandfeast.com/spatchcock-turkey/)
 
 Prep: 20 minutes
 Cook: 90 minutes
