@@ -1,4 +1,4 @@
-[![ResultImage](/images/spatchcock-turkey.jpg)]
+![ResultImage](/images/spatchcock-turkey.jpg)
 
 # Spatchcock Turkey
 [Adopted fron source](https://www.sipandfeast.com/spatchcock-turkey/)
