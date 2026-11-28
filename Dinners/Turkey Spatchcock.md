@@ -3,9 +3,9 @@
 # Spatchcock Turkey
 [Adopted fron source](https://www.sipandfeast.com/spatchcock-turkey/)
 
-Prep: 20 minutes
-Cook: 90 minutes
-Dry brine time: 1 day
+Prep: 20 minutes  
+Cook: 90 minutes  
+Dry brine time: 1 day  
 
 ## INGREDIENTS
 
